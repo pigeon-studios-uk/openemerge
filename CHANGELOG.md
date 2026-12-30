@@ -4,6 +4,19 @@ All notable changes to OpenEmerge are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.4.0] - 2026-12-30
+
+### Added
+
+- A full handbook in Help. Press F1 to open it. It covers everything in the app, and how to make every type of mod: vehicles, liveries, sounds, calls, maps, scripts and more, with examples you can copy.
+- Search in Help, and a File reference with every setting for every type of file.
+- F1 in the Code editor opens the page for the file you're working on.
+- Save all of Help as one text file, to read anywhere or give to an AI that's helping you.
+
+### Changed
+
+- F1 used to open About. It's still in the Help menu.
+
 ## [2.3.0] - 2026-12-30
 
 ### Added
@@ -47,5 +60,6 @@ The first version anyone can download.
 - **Install it or just run it.** One download, and it asks which you want. Installed, it has a Start menu entry and can be uninstalled in Windows Settings.
 - **Updates inside the app.** See what's new, download while you work, and choose when it goes in. If a new version won't start, the old one comes back by itself.
 
+[2.4.0]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.4.0
 [2.3.0]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.3.0
 [2.2.1]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.2.1
