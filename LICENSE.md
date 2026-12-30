@@ -23,9 +23,11 @@ You're a "**consumer**" if you use an App wholly or mainly for purposes outside 
 
 ## 3. You get a licence, not ownership
 
-The Apps are **free**. We give you a personal, non-exclusive, non-transferable, revocable licence to download, install and use each App on devices you own or control, for as long as you keep to this licence. You can use an App for yourself or at work, but the licence is yours alone: you can't pass you can't pass it to anyone else.
+The Apps are **free**. We give you a personal, non-exclusive, non-transferable, revocable licence to download, install and use each App on devices you own or control, for as long as you keep to this licence. You can use an App for yourself or at work, but the licence is yours alone: you can't pass it to anyone else.
 
-You can install an App on as many of your own devices as you like. If an organisation uses an App, each person who uses it accepts this licence, and the organisation is responsible for them keeping to it., design, text, pictures, names and logos belong to us or our licensors. We keep all rights that this licence doesn't expressly give you. Nothing in it transfers any ownership to you.
+You can install an App on as many of your own devices as you like. If an organisation uses an App, each person who uses it accepts this licence, and the organisation is responsible for them keeping to it.
+
+The Apps, their code, design, text, pictures, names and logos belong to us or our licensors. We keep all rights that this licence doesn't expressly give you. Nothing in it transfers any ownership to you.
 
 ## 4. Where to get an App
 
