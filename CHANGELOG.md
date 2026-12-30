@@ -4,6 +4,27 @@ All notable changes to OpenEmerge are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.0] - 2026-12-30
+
+### Added
+
+- **Liveries for vehicles from mods.** Every vehicle in your Mods folder and the Steam Workshop now has its own texture bundle, like the game's. Replace a texture with your own picture, use the panel outlines, and keep painting your picture in your own program. It's saved in your own mod, and the original mod is never changed or copied. Players need the vehicle's mod too.
+- **Paint templates.** If you made the vehicle, you can include a blank paint template with it. Other people can save it, or start their livery from it.
+- **Put in the game.** One button puts your mod in the game's Mods folder, or updates it there. The textures window says if it's in the game yet.
+- The whole **Vehicles** list now shows every vehicle's textures next to it.
+
+### Changed
+
+- **One thin bar at the bottom.** It shows what's in the folder, what's selected and your mod. Click the folder type for more about it, or the version to see what's new. The buttons that were there are in the toolbar and menus.
+
+### Fixed
+
+- The loading screen came back for a few seconds after the explorer had opened. The explorer now appears once, when the loading screen has finished.
+- Dragging the divider between two parts of a window left an empty gap instead of resizing them.
+- The folder list no longer slides sideways and cuts off names when you pick a folder deep inside it.
+- Starting OpenEmerge by opening a mod could leave the explorer stuck on the first page, with folders that didn't open.
+- A picture put on a part that had only a plain colour, like a stripe, came out mixed with the old colour. It now looks like your picture.
+
 ## [2.2.1] - 2026-12-30
 
 The first version anyone can download.
@@ -26,4 +47,5 @@ The first version anyone can download.
 - **Install it or just run it.** One download, and it asks which you want. Installed, it has a Start menu entry and can be uninstalled in Windows Settings.
 - **Updates inside the app.** See what's new, download while you work, and choose when it goes in. If a new version won't start, the old one comes back by itself.
 
+[2.3.0]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.3.0
 [2.2.1]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.2.1
