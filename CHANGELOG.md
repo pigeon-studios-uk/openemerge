@@ -4,6 +4,27 @@ All notable changes to OpenEmerge are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.5.0] - 2026-12-30
+
+### Added
+
+- A new livery asks which truck it's for, then opens that truck's textures. There's no code to write.
+- **Choose the missing file…** on the Check page puts back a picture or sound your mod uses but doesn't have.
+- **Share…** next to a truck's textures, **Paint the truck…** for liveries, and **Copy link** for mods on the Workshop.
+
+### Changed
+
+- The Share page lists what's done and what's left, with a button that takes you to each one. **Upload…** tells you what's missing instead of being grey.
+- You choose who can see a new Workshop mod. Before, it was set to only you, so friends couldn't get it.
+- The Details page only shows the name, who made it and the description. The rest is under **Show more options**.
+- The Mod creator has **Back** and **Next** buttons.
+
+### Fixed
+
+- A livery that uses a picture that isn't in the mod no longer counts as ready to share, and the app warns you before you put it in the game.
+- The About window is tall enough for everything in it, so it no longer scrolls.
+- With larger text, windows open in the middle of the app again. Some could go off the bottom of the screen.
+
 ## [2.4.0] - 2026-12-30
 
 ### Added
@@ -60,6 +81,7 @@ The first version anyone can download.
 - **Install it or just run it.** One download, and it asks which you want. Installed, it has a Start menu entry and can be uninstalled in Windows Settings.
 - **Updates inside the app.** See what's new, download while you work, and choose when it goes in. If a new version won't start, the old one comes back by itself.
 
+[2.5.0]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.5.0
 [2.4.0]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.4.0
 [2.3.0]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.3.0
 [2.2.1]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.2.1
