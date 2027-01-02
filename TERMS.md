@@ -2,7 +2,7 @@
 
 > These terms apply when you use **OpenEmerge** ("**the app**"), our free Windows app for looking through your own copy of the game EmergeNYC and making your own liveries and mods for it. Please read them, and especially section 7 on the game's files, section 8 on what you make and share, and section 10 on the risks. The app asks you to accept these terms the first time you open it, and again if they change in a way that matters; if you don't accept them, don't use it. Nothing in these terms affects your statutory rights as a consumer. The [Free App Licence](https://pigeonstudios.co.uk/legal/app-licence/) also applies, and says what you may do with the app itself. How the app handles information is explained in the [OpenEmerge Privacy Notice](https://pigeonstudios.co.uk/legal/openemerge-privacy/).
 
-This is the first version, for app version 2.2.1.
+This version adds exporting textures from the game and from mods (sections 6, 7, 8 and 9). The first version was for app version 2.2.1.
 
 ## 1. Who we are
 
@@ -56,6 +56,7 @@ Don't contact FlipSwitch Games, Valve or a real emergency service for help with 
 
 - **Looking through the game.** The app reads the files of the copy of EmergeNYC on your PC and shows you what's in them: vehicles, models, textures, sounds, text and folders.
 - **Seeing a vehicle in 3D.** You can turn it, take it apart on screen, see its parts and triangle counts, and see a livery on it.
+- **Exporting textures.** If you turn on **Edit mode**, you can save textures as pictures to paint on, both the game's own and those in mods you have installed. The app shows a notice first. For a mod, it names who made it, if the mod says so. A mod's maker can turn this off for their mod, and then the app won't export its textures. 3D models, sounds and everything else can't be exported.
 - **Making your own mod.** If you turn on **Edit mode**, you can make liveries, replace pictures, change settings and write scripts. Everything you make goes into your own mod, in your mods folder, never into the game's own files.
 - **Sharing a mod.** The **Mod creator** can pack your mod as a zip file, or upload it to the Steam Workshop. It uploads only when you press **Upload** and say yes, and only after you've ticked that you made everything in the mod or have permission to share it. It uses the Steam program on your PC and the Steam account signed in there, so Steam may show you as playing EmergeNYC while it uploads. The page is yours, under [Steam's Workshop terms](https://steamcommunity.com/sharedfiles/workshoplegalagreement), and you can change or delete it on Steam. The Mod creator only opens when Steam is running and signed in.
 - **AI disclosure.** Before you share a mod, the app asks how much of it AI made, and where. If you used AI, it adds your answer to the mod's description. It's up to you to make sure your answer is true, and to follow any rules on AI where you share the mod.
@@ -68,13 +69,17 @@ The app starts as a viewer only: nothing is changed or saved to a mod until you 
 
 ## 7. The game's files
 
-**The app is for looking at the game, not for taking things out of it.** It doesn't change the game's own files, and it has no feature that saves the game's models, textures, sounds or other content to a file. That's deliberate. **Export** only saves pictures that are part of your own mod.
+**The app is for looking at the game and painting vehicles, not for taking the game apart.** It doesn't change the game's own files. The only content it can save out of the game, or out of a mod somebody else made, is textures, so that you can paint your own work on them. It has no feature that saves models, sounds or other content to a file, and that's deliberate.
 
-The game's content still belongs to FlipSwitch Games or its licensors when you look at it in the app. We don't give you any rights in it, and we can't: your rights come from your agreement with FlipSwitch Games.
+The game's content still belongs to FlipSwitch Games or its licensors when you look at it in the app or export a texture. We don't give you any rights in it, and we can't. FlipSwitch Games' modding kit asks modders not to copy files out of EmergeNYC. Whether you may export a texture, and what you may do with it, is between you and FlipSwitch Games.
+
+**Textures from mods** belong to the people who made them, or to whoever they got them from. We don't give you any rights in those either. You may paint on one for your own use if its maker or its licence allows it. Get the maker's permission before you share anything made from it. The name in the notice comes from the mod itself. We don't check it, and it may be wrong or missing. If a mod's maker has turned texture export off, don't try to get round it.
+
+Use an exported texture only to make your own livery or mod for EmergeNYC. Don't share, upload or sell the original, on its own or in a collection, and don't use it in another game or project.
 
 You must not:
 
-- use the app, or change it or combine it with something else, to copy, extract, rip, convert or save content from the game;
+- use the app, or change it or combine it with something else, to copy, extract, rip, convert or save content from the game or from other people's mods, except by exporting textures as this section describes;
 - take screenshots, recordings or other copies of what the app shows in order to rebuild, sell or share the game's models, textures or sounds;
 - use the app to get round payment, ownership checks, encryption or any other protection in the game or in Steam; or
 - use the app with a copy of the game you aren't entitled to use.
@@ -92,7 +97,7 @@ Copying a game's content without permission can infringe copyright under the Cop
 **Only use and share what you're allowed to.** You're responsible for your mods. Before you put something into a mod, or share one, make sure:
 
 - you made it yourself, or have permission or a licence that covers what you're doing. That includes pictures, logos, fonts, sounds, 3D models and scripts, and other people's mods;
-- it doesn't include files copied out of the game. FlipSwitch Games' modding kit asks modders to share only what they made themselves;
+- it doesn't include original files copied out of the game or out of someone else's mod, such as an exported texture you haven't painted on, and nothing made from another mod's texture unless its maker agreed. FlipSwitch Games' modding kit asks modders to share only what they made themselves;
 - you credit the people whose work you use, and keep to their licence;
 - it follows the rules of the place you share it, such as the Steam Workshop; and
 - it isn't unlawful, for example because it's defamatory, harasses someone, or includes someone's personal details without good reason.
@@ -108,6 +113,8 @@ Copying a game's content without permission can infringe copyright under the Cop
 ## 9. Mods made by other people
 
 A mod can include scripts, and **scripts run inside the game on your PC**. The app tells you when a mod you're installing has scripts, but it can't tell you whether they're safe, and it doesn't check mods for viruses. Only install mods from people and places you trust.
+
+If you share a mod, other people can export its textures with the app unless you tick **Don't let people export this mod's textures in OpenEmerge** in the Mod creator before you share it. That only works in this app and from the version you ticked it in. It doesn't protect the files in your mod from other programs, and it doesn't change your rights in them.
 
 Mods made by other people aren't ours. We don't check, approve or support them, and any licence for a mod is between you and the person who made it.
 

@@ -4,6 +4,46 @@ All notable changes to OpenEmerge are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.6.0] - 2027-01-02
+
+### Added
+
+**Make lights, sirens and calls without code**
+
+- **New flash pattern…** is an editor for warning lights. Click the steps, press **Play**, and see it on a real truck.
+- **New siren…** is an editor for sirens, with buttons like a siren box so you can hear each sound as you work.
+- **New call…** is an editor for FDNY, EMS and NYPD calls, fires and patients. Every setting says what it does.
+- The flash and siren editors show the truck in 3D on a street from the game, at night or by day. Its own lights light up the road and buildings. You see the front and back at once, and turning one view turns the other. Untick **Front and back** for one big view.
+
+**Test your mod in the game**
+
+- **Test this mod** (**F9**) starts EmergeNYC with your mod in test mode. You don't have to type anything into Steam any more.
+- **What the game said** (**Shift+F9**) shows the game's own mods report and log in the app, and keeps up while you play. Double-click a line to open that file at that line.
+- The same window answers **Why am I seeing the stock truck?** for your mod.
+- **Mod conflicts** (**Ctrl+Shift+K**) shows which mods change the same thing, and which one wins. You can switch mods on and off, change their order and save sets of mods under a name.
+
+**Find mistakes in your Unity build**
+
+- The Check page and **F7** now look inside your Unity build for things that make the game refuse a model or show it wrong: too many lights or objects, constraints, scripts, cameras, metal that turns black and lights with "headlight" in their name.
+- Controls that move more than 20 m or turn more than 360 degrees are found too. **Set it to 20 m** puts one that moves too far back to what the game takes.
+- Each of these says if it's **Proven in the game** or **Only suspected**, and you can see how close your models are to the limits.
+
+**Export textures**
+
+- You can export textures in Edit mode, to paint on: the game's own, and those in mods you have installed. A notice comes first and says who made them. Models and sounds still can't be saved.
+- If you make mods, you can turn that off for yours. Tick **Don't let people export this mod's textures in OpenEmerge** on the Mod creator's Details page, then share your mod again.
+
+### Changed
+
+- Turning on **Edit mode** now asks you to **Proceed** or **Cancel** first. You can switch that off.
+- The terms of use now cover texture export, so the app asks you to accept them again.
+- The Check page and **F7** look the same now. Mistakes are in groups, and the new ones have a short title, what players would see and how to fix it.
+
+### Fixed
+
+- A control that follows another control on the same vehicle no longer counts as a mistake.
+- Closing a 3D window while it's still loading no longer shows an error.
+
 ## [2.5.0] - 2026-12-30
 
 ### Added
@@ -81,6 +121,7 @@ The first version anyone can download.
 - **Install it or just run it.** One download, and it asks which you want. Installed, it has a Start menu entry and can be uninstalled in Windows Settings.
 - **Updates inside the app.** See what's new, download while you work, and choose when it goes in. If a new version won't start, the old one comes back by itself.
 
+[2.6.0]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.6.0
 [2.5.0]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.5.0
 [2.4.0]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.4.0
 [2.3.0]: https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.3.0

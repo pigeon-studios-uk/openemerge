@@ -43,6 +43,9 @@
 - **Replace pictures** with your own, or open yours in a program such as Photoshop and see it change as you save.
 - **Edit mod files** in a code editor that knows every field of all 24 mod types in the official mod kit (1.2.0), suggests them as you type, and points out mistakes.
 - **Create a mod** from 24 types, from sirens and liveries to calls and scripts. The app makes the folder and tells you what to do next.
+- **Warning lights, sirens and calls without code.** Three editors with buttons instead of text. Lights and sirens run on a truck in 3D, on a street from the game.
+- **Find out why it doesn't work.** The app looks inside your Unity build, starts the game with your mod in test mode, and shows what the game said about it.
+- **See which mods clash**, switch them on and off, and keep sets of them.
 - **Share it** on the Steam Workshop through the Steam app you're signed in to, or as one zip. The app checks it against the game's rules first.
 - **Check, export and install** your mod. Everything goes into your own mod, and the game's files are never changed.
 
@@ -74,7 +77,7 @@
 
 ## What it won't do
 
-OpenEmerge shows you the game's files, but it doesn't copy them out. There's no way to save the game's models, textures or sounds from it, and **Export** only writes your own mod. Please don't put other people's work in your mods without asking them.
+OpenEmerge shows you the game's files, but it isn't for copying them. You can save textures, from the game or from a mod, as pictures to paint on, after a warning that says who made them. If you make mods, one tick in the Mod creator turns this off for yours. Models and sounds can't be saved. Please don't put other people's work in your mods without asking them.
 
 ## Requirements
 
@@ -131,7 +134,7 @@ No. It's an unofficial tool, and not made or approved by FlipSwitch Games.
 No. It only opens the game's files to read them. Your mods go in your mods folder, where the game looks for them.
 
 **Can I save the game's models or textures with it?**
-No. It's made for looking and for making your own work, so there's no way to copy the game's files out.
+Textures, yes, in Edit mode, so you can paint your own livery on them. It works for the game's textures and for those in mods you have installed. They still belong to whoever made them, so don't share the originals, and ask a mod's maker before you share anything made from theirs. Models and sounds can't be saved.
 
 **Why does a truck say "Not recommended"?**
 The game's official mod kit advises 300,000 triangles or fewer for a vehicle, to keep big fires running smoothly. Some of the game's own trucks have more. The warning is there for models you make.
